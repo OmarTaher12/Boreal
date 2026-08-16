@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BOREAL — Canadian Wilderness Expeditions</title>
+<link rel="icon" type="image/png" href="maple-leaf.png">
+<meta name="description" content="Extraordinary journeys through Canada's most remote landscapes. Private expeditions, wilderness camps, and cinematic exploration of the wild north.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ================= LOADER ================= -->
+<div class="loader" id="loader">
+  <div class="loader-mark"><img src="maple-leaf.png" alt="" class="loader-mark-icon">BOREAL</div>
+  <div class="loader-bar"><span></span></div>
+</div>
+
+<!-- ================= GRAIN / VIGNETTE OVERLAY ================= -->
+<div class="grain-overlay"></div>
+
+<!-- ================= CUSTOM CURSOR (desktop only) ================= -->
+<div class="cursor" id="cursor"><span></span></div>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-mark"><img src="maple-leaf.png" alt="" class="nav-mark-icon">BOREAL</a>
+    <nav class="nav-links">
+      <a href="#experiences" data-nav>Experiences</a>
+      <a href="#camps" data-nav>Camps</a>
+      <a href="#journey" data-nav>Canada</a>
+      <a href="#journey-story" data-nav>The Journey</a>
+      <a href="#about" data-nav>About</a>
+      <a href="#enquire" data-nav class="nav-enquire">Enquire</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ================= MOBILE MENU ================= -->
+<div class="mobile-menu" id="mobileMenu">
+  <nav class="mobile-menu-links">
+    <a href="#experiences" data-nav data-idx="01">Experiences</a>
+    <a href="#camps" data-nav data-idx="02">Camps</a>
+    <a href="#journey" data-nav data-idx="03">Canada</a>
+    <a href="#journey-story" data-nav data-idx="04">The Journey</a>
+    <a href="#about" data-nav data-idx="05">About</a>
+    <a href="#enquire" data-nav data-idx="06">Enquire</a>
+  </nav>
+  <div class="mobile-menu-footer">
+    <span>46.8139° N, 71.2080° W</span>
+    <span>CANADA</span>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="hero">
+    <div class="hero-bg img-reveal">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/View%20from%20above%20on%20Moraine%20Lake%2C%20Alberta%2C%20Canada%2C%20Banff%20National%20Park.jpg?width=1920" alt="Aerial view of Moraine Lake, Canadian Rockies" id="heroImg">
+      <div class="hero-scrim"></div>
+    </div>
+    <div class="hero-content">
+      <p class="eyebrow reveal-line">CANADA &nbsp;/&nbsp; EXPEDITION No. 001</p>
+      <h1 class="hero-title">
+        <span class="reveal-line">THE&nbsp;WILD</span>
+        <span class="reveal-line">NORTH</span>
+      </h1>
+      <p class="hero-sub reveal-line">Extraordinary journeys through Canada's most remote landscapes.</p>
+      <a href="#experiences" class="btn btn-ghost reveal-line" data-nav>
+        <span>Explore Canada</span>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.2"/></svg>
+      </a>
+    </div>
+    <div class="hero-log">
+      <span>51.4254° N, 116.1773° W</span>
+      <span>MORAINE LAKE — ALBERTA</span>
+      <span>ALT. 1,884M</span>
+    </div>
+    <div class="scroll-cue">
+      <span>SCROLL</span>
+      <div class="scroll-cue-line"><i></i></div>
+    </div>
+  </section>
+
+  <!-- ================= INTRO / STORY ================= -->
+  <section class="intro" id="about">
+    <div class="intro-inner">
+      <p class="intro-eyebrow reveal-up">01 — THE LAND</p>
+      <h2 class="intro-statement">
+        <span class="reveal-word">Canada</span> <span class="reveal-word">is</span> <span class="reveal-word">not</span>
+        <span class="reveal-word">simply</span> <span class="reveal-word">a</span>
+        <span class="reveal-word em">destination.</span><br>
+        <span class="reveal-word">It</span> <span class="reveal-word">is</span> <span class="reveal-word">a</span>
+        <span class="reveal-word">vast,</span> <span class="reveal-word">untamed</span>
+        <span class="reveal-word">geography</span> <span class="reveal-word">—</span>
+        <span class="reveal-word">nine</span> <span class="reveal-word">million</span>
+        <span class="reveal-word">square</span> <span class="reveal-word">kilometres</span>
+        <span class="reveal-word">waiting</span> <span class="reveal-word">to</span>
+        <span class="reveal-word">be</span> <span class="reveal-word em">experienced.</span>
+      </h2>
+      <div class="intro-meta reveal-up">
+        <p>Six expeditions. Three private camps. One continuous journey from the Pacific coast to the Arctic Circle — built for those who travel to feel small again.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCES ================= -->
+  <section class="experiences" id="experiences">
+    <div class="section-head">
+      <p class="section-eyebrow reveal-up">02 — EXPEDITIONS</p>
+      <h2 class="section-title reveal-up">Six ways<br>north.</h2>
+      <p class="section-desc reveal-up">Each journey is built around a single Canadian geography — led by field guides who call it home.</p>
+    </div>
+
+    <div class="exp-list" id="expList">
+
+      <article class="exp-row" data-exp>
+        <div class="exp-media img-reveal" data-cursor="VIEW">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fjord%20in%20northern%20Baffin%20Island%2C%20Nunavut.jpg?width=1400" alt="Fjord in northern Baffin Island, Nunavut">
+        </div>
+        <div class="exp-info">
+          <span class="exp-num">01</span>
+          <h3 class="exp-name">Arctic North</h3>
+          <p class="exp-loc">Baffin Island, Nunavut</p>
+          <p class="exp-desc">Sea ice, fjord walls, and silence measured in centuries. Travel by ski-plane into Canada's high Arctic for a week among glaciers few will ever see.</p>
+          <div class="exp-data">
+            <span>72°41'N</span><span>ALT. 400M</span><span>AVG −18°C</span>
+          </div>
+          <a href="#enquire" class="exp-cta" data-nav>Discover <em>→</em></a>
+        </div>
+      </article>
+
+      <article class="exp-row reverse" data-exp>
+        <div class="exp-media img-reveal" data-cursor="VIEW">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Louise%2C%20Banff%20National%20Park%2C%20Canada.jpg?width=1400" alt="Lake Louise, Banff National Park">
+        </div>
+        <div class="exp-info">
+          <span class="exp-num">02</span>
+          <h3 class="exp-name">Rocky Mountains</h3>
+          <p class="exp-loc">Banff &amp; Lake Louise, Alberta</p>
+          <p class="exp-desc">Glacial lakes the colour of sea glass, held between limestone peaks. A slow expedition on foot, by canoe, and above the treeline.</p>
+          <div class="exp-data">
+            <span>51°25'N</span><span>ALT. 1,750M</span><span>AVG 6°C</span>
+          </div>
+          <a href="#enquire" class="exp-cta" data-nav>Discover <em>→</em></a>
+        </div>
+      </article>
+
+      <article class="exp-row" data-exp>
+        <div class="exp-media img-reveal" data-cursor="VIEW">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Robson%20Park-British%20Columbia-Canada.JPG?width=1400" alt="Mount Robson Park, British Columbia">
+        </div>
+        <div class="exp-info">
+          <span class="exp-num">03</span>
+          <h3 class="exp-name">British Columbia</h3>
+          <p class="exp-loc">Coast Mountains &amp; Interior</p>
+          <p class="exp-desc">Temperate rainforest gives way to granite spires. Track grizzly along glacial rivers before dropping into fjords carved by ancient ice.</p>
+          <div class="exp-data">
+            <span>53°07'N</span><span>ALT. 2,200M</span><span>AVG 4°C</span>
+          </div>
+          <a href="#enquire" class="exp-cta" data-nav>Discover <em>→</em></a>
+        </div>
+      </article>
+
+      <article class="exp-row reverse" data-exp>
+        <div class="exp-media img-reveal" data-cursor="VIEW">
+          <img src="Kluane National Park, Yukon.jpg" alt="Kathleen Lake, Yukon">
+        </div>
+        <div class="exp-info">
+          <span class="exp-num">04</span>
+          <h3 class="exp-name">Yukon Wilderness</h3>
+          <p class="exp-loc">Kluane National Park, Yukon</p>
+          <p class="exp-desc">Home to Canada's tallest peak and its largest non-polar icefield. Fly by bush plane into a valley with no roads and no names.</p>
+          <div class="exp-data">
+            <span>60°45'N</span><span>ALT. 900M</span><span>AVG −4°C</span>
+          </div>
+          <a href="#enquire" class="exp-cta" data-nav>Discover <em>→</em></a>
+        </div>
+      </article>
+
+      <article class="exp-row" data-exp>
+        <div class="exp-media img-reveal" data-cursor="VIEW">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Maligne%20Lake%2C%20Jasper%20National%20Park%2C%20Alberta%2C%20Canada.jpg?width=1400" alt="Maligne Lake, Jasper National Park">
+        </div>
+        <div class="exp-info">
+          <span class="exp-num">05</span>
+          <h3 class="exp-name">Canadian Rockies</h3>
+          <p class="exp-loc">Jasper National Park, Alberta</p>
+          <p class="exp-desc">The largest dark-sky preserve on earth. Nights spent beneath auroras, days spent tracing the Icefields Parkway by private vehicle and trail.</p>
+          <div class="exp-data">
+            <span>52°42'N</span><span>ALT. 1,200M</span><span>AVG 1°C</span>
+          </div>
+          <a href="#enquire" class="exp-cta" data-nav>Discover <em>→</em></a>
+        </div>
+      </article>
+
+      <article class="exp-row reverse" data-exp>
+        <div class="exp-media img-reveal" data-cursor="VIEW">
+          <img src="Newfoundland and Labrador.jpg" alt="Quill Creek, Kluane National Park">
+        </div>
+        <div class="exp-info">
+          <span class="exp-num">06</span>
+          <h3 class="exp-name">Atlantic Coast</h3>
+          <p class="exp-loc">Newfoundland &amp; Labrador</p>
+          <p class="exp-desc">Icebergs drift south along the coast each spring. Sea kayak beneath thousand-year-old ice and sleep in outports reachable only by boat.</p>
+          <div class="exp-data">
+            <span>49°30'N</span><span>ALT. SEA LVL</span><span>AVG 2°C</span>
+          </div>
+          <a href="#enquire" class="exp-cta" data-nav>Discover <em>→</em></a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ================= CAMPS ================= -->
+  <section class="camps" id="camps">
+    <div class="section-head light">
+      <p class="section-eyebrow reveal-up">03 — WHERE YOU STAY</p>
+      <h2 class="section-title reveal-up">The camps.</h2>
+      <p class="section-desc reveal-up">Three private wilderness camps, each built to disappear into its landscape rather than dominate it.</p>
+    </div>
+
+    <div class="camp-grid">
+      <article class="camp-card" data-camp>
+        <div class="camp-img img-reveal" data-cursor="EXPLORE">
+          <img src="Northstar Camp.jpg" alt="Northstar Camp, Yukon">
+        </div>
+        <div class="camp-body">
+          <h3>Northstar Camp</h3>
+          <p class="camp-loc">Yukon — 60.7°N, 137.5°W</p>
+          <p class="camp-desc">Eight cabins on the shore of a glacial lake, built for aurora season. No roads in. No noise out.</p>
+          <button class="camp-toggle" data-toggle>Discover <span>+</span></button>
+          <div class="camp-more">
+            <p>Reached by float plane only. Wood-fired saunas, a single communal hearth, and window walls angled north toward the aurora oval. Six-night minimum, October through April.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="camp-card" data-camp>
+        <div class="camp-img img-reveal" data-cursor="EXPLORE">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Canadian%20Rockies%20-%20Jasper%20National%20Park.jpg?width=1200" alt="Alpine House, British Columbia">
+        </div>
+        <div class="camp-body">
+          <h3>Alpine House</h3>
+          <p class="camp-loc">British Columbia — 51.4°N, 116.2°W</p>
+          <p class="camp-desc">A single glass-walled lodge suspended above a valley of larch and limestone.</p>
+          <button class="camp-toggle" data-toggle>Discover <span>+</span></button>
+          <div class="camp-more">
+            <p>Four suites, a heli-pad, and a guide-to-guest ratio of one to two. Built from reclaimed timber and stone quarried within a mile of the site. Open June through September.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="camp-card" data-camp>
+        <div class="camp-img img-reveal" data-cursor="EXPLORE">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ivvavik%20National%20Park%20landscape%20with%20Firth%20River%20in%20mountain%20reach.jpg?width=1200" alt="Aurora Camp, Nunavut">
+        </div>
+        <div class="camp-body">
+          <h3>Aurora Camp</h3>
+          <p class="camp-loc">Nunavut — 72.7°N, 77.9°W</p>
+          <p class="camp-desc">Six insulated pods on Baffin Island's edge, built for polar expedition support.</p>
+          <button class="camp-toggle" data-toggle>Discover <span>+</span></button>
+          <div class="camp-more">
+            <p>The northernmost camp in our collection — base for sea-ice crossings and narwhal migration season. Satellite-linked, fully staffed, accessible by ski-plane from Pond Inlet.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= JOURNEY MAP ================= -->
+  <section class="journey-map" id="journey">
+    <div class="section-head">
+      <p class="section-eyebrow reveal-up">04 — THE ROUTE</p>
+      <h2 class="section-title reveal-up">One coast<br>to the other.</h2>
+      <p class="section-desc reveal-up">A single continuous route from the Pacific to the Arctic Circle. Select a waypoint.</p>
+    </div>
+
+    <div class="map-wrap">
+      <div class="map-svg-holder" id="mapSvgHolder">
+        <!-- SVG injected/inline below -->
+        <svg viewBox="0 0 600 620" class="canada-map" id="canadaMap" xmlns="http://www.w3.org/2000/svg">
+          <!-- Stylised route line -->
+          <path id="routePath" d="M120,520 C160,460 140,400 190,360 C240,320 220,260 280,220 C340,180 320,120 380,70" />
+          <!-- Waypoints -->
+          <g class="waypoint" data-stop="0" tabindex="0" role="button" aria-label="Vancouver waypoint" transform="translate(120,520)">
+            <circle r="16" class="wp-halo"/><circle r="5" class="wp-dot"/>
+          </g>
+          <g class="waypoint" data-stop="1" tabindex="0" role="button" aria-label="British Columbia waypoint" transform="translate(190,360)">
+            <circle r="16" class="wp-halo"/><circle r="5" class="wp-dot"/>
+          </g>
+          <g class="waypoint" data-stop="2" tabindex="0" role="button" aria-label="Rocky Mountains waypoint" transform="translate(280,220)">
+            <circle r="16" class="wp-halo"/><circle r="5" class="wp-dot"/>
+          </g>
+          <g class="waypoint" data-stop="3" tabindex="0" role="button" aria-label="Yukon waypoint" transform="translate(340,140)">
+            <circle r="16" class="wp-halo"/><circle r="5" class="wp-dot"/>
+          </g>
+          <g class="waypoint" data-stop="4" tabindex="0" role="button" aria-label="Arctic Canada waypoint" transform="translate(380,70)">
+            <circle r="16" class="wp-halo"/><circle r="5" class="wp-dot"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="map-panel">
+        <div class="map-panel-inner" id="mapPanel" aria-live="polite">
+          <!-- populated via JS -->
+        </div>
+        <div class="map-dots" id="mapDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= JOURNEY STORY / TIMELINE ================= -->
+  <section class="stages" id="journey-story">
+    <div class="section-head">
+      <p class="section-eyebrow reveal-up">05 — HOW A JOURNEY UNFOLDS</p>
+      <h2 class="section-title reveal-up">The expedition<br>arc.</h2>
+    </div>
+    <div class="stages-list" id="stagesList">
+      <div class="stages-rail" aria-hidden="true"><span class="stages-rail-fill" id="stagesRailFill"></span></div>
+      <div class="stage-row reveal-up"><span class="stage-num">01</span><span class="stage-name">Arrival</span><span class="stage-desc">Private transfer from your point of entry to base camp, with a full field briefing en route.</span></div>
+      <div class="stage-row reveal-up"><span class="stage-num">02</span><span class="stage-name">Preparation</span><span class="stage-desc">Gear fitting, route briefing, and a first night acclimatising at camp.</span></div>
+      <div class="stage-row reveal-up"><span class="stage-num">03</span><span class="stage-name">Departure</span><span class="stage-desc">Ski-plane, helicopter, or trail — however the terrain demands, at first light.</span></div>
+      <div class="stage-row reveal-up"><span class="stage-num">04</span><span class="stage-name">Expedition</span><span class="stage-desc">Days in the field with your guide, shaped by weather, wildlife, and terrain rather than a fixed itinerary.</span></div>
+      <div class="stage-row reveal-up"><span class="stage-num">05</span><span class="stage-name">Discovery</span><span class="stage-desc">The moments the whole journey is built around — an ice cave, a caribou crossing, an aurora.</span></div>
+      <div class="stage-row reveal-up"><span class="stage-num">06</span><span class="stage-name">Return</span><span class="stage-desc">A final night at camp before private transfer home, journal in hand.</span></div>
+    </div>
+  </section>
+
+  <!-- ================= CINEMATIC VIDEO SECTION ================= -->
+  <section class="film" id="film">
+    <div class="film-media img-reveal" data-cursor="PLAY">
+      <video
+        src="Canada.mp4"
+        id="filmVideo"
+        poster="canada.jpg"
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        aria-label="Field footage — aurora over the wild north"
+      ></video>
+    </div>
+    <div class="film-content">
+      <p class="eyebrow reveal-up">FIELD FOOTAGE</p>
+      <h2 class="film-title reveal-up">THE NORTH<br>IS WAITING.</h2>
+      <button class="btn btn-outline reveal-up" id="watchFilmBtn" type="button" aria-pressed="false">
+        <span class="play-ring"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4 2.5L11 7L4 11.5V2.5Z" fill="currentColor"/></svg></span>
+        <span id="watchFilmText">Watch Film</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ================= QUOTE ================= -->
+  <section class="quote-section">
+    <p class="quote-eyebrow reveal-up">FIELD NOTES</p>
+    <blockquote class="quote-text">
+      <span class="reveal-up">Some places are visited.</span><br>
+      <span class="reveal-up">Others are <em>experienced.</em></span>
+    </blockquote>
+  </section>
+
+  <!-- ================= HOW IT WORKS ================= -->
+  <section class="how" id="how">
+    <div class="section-head">
+      <p class="section-eyebrow reveal-up">06 — THE PROCESS</p>
+      <h2 class="section-title reveal-up">Six steps<br>north.</h2>
+    </div>
+    <div class="how-grid">
+      <div class="how-item reveal-up"><span>01</span><h4>Discover</h4><p>Explore expeditions and camps to find your geography.</p></div>
+      <div class="how-item reveal-up"><span>02</span><h4>Plan</h4><p>A private consultation shapes your route, dates, and pace.</p></div>
+      <div class="how-item reveal-up"><span>03</span><h4>Prepare</h4><p>Gear lists, field briefings, and travel logistics, handled for you.</p></div>
+      <div class="how-item reveal-up"><span>04</span><h4>Depart</h4><p>Meet your guide and begin the journey into the wild north.</p></div>
+      <div class="how-item reveal-up"><span>05</span><h4>Explore</h4><p>Days shaped by terrain, weather, and what the land offers.</p></div>
+      <div class="how-item reveal-up"><span>06</span><h4>Return</h4><p>Home changed, with a journal full of a place few have seen.</p></div>
+    </div>
+  </section>
+
+  <!-- ================= FINAL CTA ================= -->
+  <section class="final-cta" id="enquire">
+    <div class="final-cta-bg img-reveal">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Maligne%20Lake%2C%20Jasper%20National%20Park%2C%20Alberta%2C%20Canada.jpg?width=1920" alt="Maligne Lake at dusk">
+      <div class="hero-scrim"></div>
+    </div>
+    <div class="final-cta-content">
+      <p class="eyebrow reveal-up">START PLANNING</p>
+      <h2 class="final-cta-title reveal-up">FIND YOUR<br>NORTH.</h2>
+      <p class="final-cta-sub reveal-up">Canada is waiting beyond the ordinary.</p>
+
+      <form class="enquire-form reveal-up" id="enquireForm">
+        <div class="form-row">
+          <input type="text" name="name" placeholder="Full name" required>
+          <input type="email" name="email" placeholder="Email address" required>
+        </div>
+        <div class="form-row">
+          <select name="expedition" required>
+            <option value="" disabled selected>Choose an expedition</option>
+            <option>Arctic North</option>
+            <option>Rocky Mountains</option>
+            <option>British Columbia</option>
+            <option>Yukon Wilderness</option>
+            <option>Canadian Rockies</option>
+            <option>Atlantic Coast</option>
+          </select>
+          <input type="text" name="dates" placeholder="Preferred dates (optional)">
+        </div>
+        <button type="submit" class="btn btn-solid">
+          <span>Enquire</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.2"/></svg>
+        </button>
+      </form>
+      <div class="enquire-success" id="enquireSuccess">
+        <p>Your enquiry has been received.</p>
+        <p class="small">A member of our expedition team will reply within 24 hours.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <p class="footer-mark"><img src="maple-leaf.png" alt="" class="footer-mark-icon">BOREAL</p>
+      <p class="footer-tag">Canadian Wilderness Expeditions</p>
+    </div>
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h5>Explore</h5>
+        <a href="#experiences" data-nav>Experiences</a>
+        <a href="#camps" data-nav>Camps</a>
+        <a href="#journey" data-nav>Canada</a>
+        <a href="#journey-story" data-nav>The Journey</a>
+      </div>
+      <div class="footer-col">
+        <h5>Studio</h5>
+        <a href="#about" data-nav>About</a>
+        <a href="#enquire" data-nav>Enquire</a>
+        <a href="#" data-nolink>Journal</a>
+        <a href="#" data-nolink>Press</a>
+      </div>
+      <div class="footer-col">
+        <h5>Connect</h5>
+        <a href="#" data-nolink>Instagram</a>
+        <a href="#" data-nolink>YouTube</a>
+        <a href="#" data-nolink>Privacy</a>
+        <a href="#" data-nolink>Terms</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 BOREAL EXPEDITIONS. A fictional brand, concept &amp; design study.</span>
+    <span>MADE FOR THE WILD NORTH</span>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
